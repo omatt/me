@@ -88,16 +88,6 @@ class MyHomePage extends StatelessWidget {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.stretch,
                       children: [
-                        const Text(
-                          'omatt.',
-                          style: TextStyle(
-                            color: _accent,
-                            fontSize: 22,
-                            fontWeight: FontWeight.w800,
-                            letterSpacing: -0.8,
-                          ),
-                        ),
-                        SizedBox(height: wide ? 44 : 24),
                         _ProfileCard(wide: wide),
                         SizedBox(height: wide ? 34 : 24),
                         Semantics(
