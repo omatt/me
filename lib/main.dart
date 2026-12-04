@@ -1,15 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 
-/// Library has yet to support null-safety
-/// Add argumesnts--no-sound-null-safety
 import 'package:material_design_icons_flutter/material_design_icons_flutter.dart';
 import 'package:url_launcher/url_launcher.dart';
-import 'package:url_strategy/url_strategy.dart';
 
 void main() {
-  /// Removes hash/pound (#) sign on the root URL
-  // setPathUrlStrategy();
   runApp(MyApp());
 }
 
@@ -34,12 +29,13 @@ class MyHomePage extends StatefulWidget {
 
 class Constants {
   static const socialName = "Omatt";
-  static const description = "Software Engineer (Android, Flutter) \npassionate in opensource tech and latest computing trends.\nLikes tinkering stuff and mechanical keyboards.";
+  static const description = "Software Developer with experience building cross-platform apps\nand has passion in open-source tech and latest computing trends.\nEnjoys tinkering stuff and mechanical keyboards.";
 
   static const userLinkStackOverflow =
       'https://stackoverflow.com/users/2497859/omatt';
   static const userLinkGitHub = 'https://github.com/omatt';
   static const userLinkLinkedIn = 'https://linkedin.com/in/omarmatthewreyes';
+  static const userLinkGooglePlay = 'https://play.google.com/store/apps/developer?id=Omatt';
 
   static const paddingSmall = 16.0;
   static const paddingNormal = 32.0;
@@ -109,6 +105,15 @@ class _MyHomePageState extends State<MyHomePage> {
                     height: 1,
                     color: Colors.grey[300],
                   ),
+                  const SizedBox(
+                    height: Constants.paddingNormal,
+                  ),
+                  SocialButton(
+                    url: Constants.userLinkGitHub,
+                    icon: MdiIcons.github,
+                    iconColor: Colors.black,
+                    label: "GitHub profile",
+                  ),
                   SizedBox(
                     height: Constants.paddingNormal,
                   ),
@@ -122,19 +127,19 @@ class _MyHomePageState extends State<MyHomePage> {
                     height: Constants.paddingNormal,
                   ),
                   SocialButton(
-                    url: Constants.userLinkGitHub,
-                    icon: MdiIcons.github,
-                    iconColor: Colors.black,
-                    label: "GitHub profile",
-                  ),
-                  const SizedBox(
-                    height: Constants.paddingNormal,
-                  ),
-                  SocialButton(
                     url: Constants.userLinkLinkedIn,
                     icon: MdiIcons.linkedin,
                     iconColor: Colors.blue,
                     label: "LinkedIn profile",
+                  ),
+                  SizedBox(
+                    height: Constants.paddingNormal,
+                  ),
+                  SocialButton(
+                    url: Constants.userLinkGooglePlay,
+                    icon: MdiIcons.googlePlay,
+                    iconColor: Colors.green,
+                    label: "Published Apps",
                   ),
                   SizedBox(
                     height: Constants.paddingNormal,
